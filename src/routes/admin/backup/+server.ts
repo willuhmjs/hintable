@@ -1,6 +1,6 @@
 import { redirect, type RequestHandler } from '@sveltejs/kit';
 import { prisma } from '$lib/server/prisma/prismaConnection';
-import { JWT_SECRET, ADMIN_LOGIN } from '$env/static/private';
+import { JWT_SECRET, ADMIN_LOGIN } from '$app/env/private';
 import jwt from 'jsonwebtoken';
 
 

@@ -1,5 +1,5 @@
 <script>
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
     import {
 		faFaceGrinStars,
 		faFaceSadCry,
@@ -13,7 +13,7 @@
 <div class="flex">
     <div class="wrapper">
         <h1 class="display"><Fa icon={faFaceSadTear}/></h1>
-        <h1>{$page.status}: {$page.error.message}</h1>
+        <h1>{page.status}: {page.error.message}</h1>
     </div>
 </div>
 

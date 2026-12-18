@@ -1,8 +1,8 @@
 <script lang="ts">
-    import { type difficulty} from "$lib/utils";
+    import { type difficulty as Difficulty } from "$lib/utils";
     export let title = 'hintable - an exciting word guessing game';
     export let description = 'Can you guess a word with just five hints? Try this exciting game and put your vocabulary to the test!';
-    export let difficulty: difficulty | null = null;
+    export let difficulty: Difficulty | null = null;
 
 
 </script>

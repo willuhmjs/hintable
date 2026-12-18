@@ -67,12 +67,12 @@
 					<div class="wordRightInfoIcons">
 						{#if userWordStat}
 							{#if userWordStat?.usedLifeline}
-								<Fa fw="true" icon={faLifeRing} />
+								<Fa fw={true} icon={faLifeRing} />
 							{/if}
 							{#if userWordStat.hintsLeft >= 0}
-								<Fa fw="true" icon={faFaceGrinStars} />
+								<Fa fw={true} icon={faFaceGrinStars} />
 							{:else if userWordStat.hintsLeft === -1}
-								<Fa fw="true" icon={faFaceSadCry} />
+								<Fa fw={true} icon={faFaceSadCry} />
 							{/if}
 						{/if}
 					</div>

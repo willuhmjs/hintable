@@ -30,7 +30,7 @@
 				target="_blank"
 				rel="noopener noreferrer"
 			>
-				<Fa icon={faTwitterSquare} fw="true" />
+				<Fa icon={faTwitterSquare} fw={true} />
 			</a>
 		</li>
 		<li>
@@ -40,7 +40,7 @@
 				target="_blank"
 				rel="noopener noreferrer"
 			>
-				<Fa icon={faFacebookSquare} fw="true" />
+				<Fa icon={faFacebookSquare} fw={true} />
 			</a>
 		</li>
 		<li>
@@ -52,7 +52,7 @@
 				target="_blank"
 				rel="noopener noreferrer"
 			>
-				<Fa icon={faLinkedin} fw="true" />
+				<Fa icon={faLinkedin} fw={true} />
 			</a>
 		</li>
 		<li>
@@ -64,7 +64,7 @@
 				target="_blank"
 				rel="noopener noreferrer"
 			>
-				<Fa icon={faTumblrSquare} fw="true" />
+				<Fa icon={faTumblrSquare} fw={true} />
 			</a>
 		</li>
 	</ul>

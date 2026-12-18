@@ -41,7 +41,7 @@
 			<Fa
 				icon={faShareNodes}
 				pull="left"
-				fw="true"
+				fw={true}
 				id="shareIcon"
 				style="transform:translate(-5px, -0.33em); text-align: center; padding: 7px; border-radius: 50%; width: 100%; height: 100%;"
 				class={shareActivated ? 'headerbuttonactive' : ''}
@@ -58,7 +58,7 @@
 		>
 			<Fa
 				icon={faBars}
-				fw="true"
+				fw={true}
 				id="headerIcon"
 				style="transform:translateY(-0.33em); text-align: center; padding: 7px; border-radius: 50%; width: 100%; height: 100%;"
 				class={menuActivated ? 'headerbuttonactive' : ''}

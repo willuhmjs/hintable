@@ -1,5 +1,5 @@
 import { redirect } from '@sveltejs/kit';
-import { JWT_SECRET, ADMIN_LOGIN } from '$env/static/private';
+import { JWT_SECRET, ADMIN_LOGIN } from '$app/env/private';
 
 import jwt from "jsonwebtoken";
 export const load = async ({ cookies }) => {

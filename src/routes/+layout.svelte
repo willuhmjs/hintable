@@ -3,7 +3,7 @@
 	import { theme } from '$lib/utils';
 	import '@fontsource-variable/montserrat';
 	import { onMount } from 'svelte';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 
 	onMount(() => {
 		theme.subscribe((value) => {

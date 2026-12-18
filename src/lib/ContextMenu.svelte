@@ -27,23 +27,23 @@
 		{#if !$ended}
 			<li>
 				<button on:click={giveUp} class="menubutton"
-					><Fa fw="true" style="margin-right: 8px" icon={faFlag} />Give Up</button
+					><Fa fw={true} style="margin-right: 8px" icon={faFlag} />Give Up</button
 				>
 			</li>
 			<li>
 				<button on:click={() => ($usedLifeline = true)} class="menubutton"
-					><Fa fw="true" style="margin-right: 8px" icon={faLifeRing} />Extra Hint</button
+					><Fa fw={true} style="margin-right: 8px" icon={faLifeRing} />Extra Hint</button
 				>
 			</li>
 		{/if}
 		<li>
 			<a href="/menu" class="menubutton"
-				><Fa fw="true" style="margin-right: 8px" icon={faBackward} />Previous Games</a
+				><Fa fw={true} style="margin-right: 8px" icon={faBackward} />Previous Games</a
 			>
 		</li>
 		<li>
 			<button on:click={() => ($theme = $theme === 'light' ? 'dark' : 'light')} class="menubutton">
-				<Fa fw="true" style="margin-right: 8px" icon={$theme === 'light' ? faMoon : faSun} />Toggle
+				<Fa fw={true} style="margin-right: 8px" icon={$theme === 'light' ? faMoon : faSun} />Toggle
 				Theme
 			</button>
 		</li>

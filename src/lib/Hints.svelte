@@ -72,7 +72,7 @@
 	<div class="hintbox lifeline">
 		<div class="hinttext">
 			<p class="icon">
-				<Fa icon={faLifeRing} fw="true" />
+				<Fa icon={faLifeRing} fw={true} />
 			</p>
 			<p>I start with "{word[0]}" and am {word.length} letters long.</p>
 		</div>

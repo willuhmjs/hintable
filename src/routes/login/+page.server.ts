@@ -1,5 +1,5 @@
 import type { Actions } from './$types';
-import { ADMIN_LOGIN, JWT_SECRET } from '$env/static/private';
+import { ADMIN_LOGIN, JWT_SECRET } from '$app/env/private';
 import jwt from "jsonwebtoken";
 
 
